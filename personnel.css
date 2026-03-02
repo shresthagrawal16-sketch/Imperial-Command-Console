@@ -1,0 +1,92 @@
+
+.search-section {
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.6);
+    border: 1px solid var(--color-sith-red);
+    border-radius: 8px;
+    padding: 5px 15px;
+}
+
+#searchInput {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    padding: 10px;
+    font-family: inherit;
+    outline: none;
+}
+
+.personnel-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    max-height: 70vh;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+.profile-card {
+    background: rgba(15, 5, 5, 0.5);
+    padding: 20px;
+    border: 1px solid rgba(255, 50, 50, 0.2);
+    border-radius: 8px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition: 0.3s;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-sith-red);
+    box-shadow: 0 5px 20px rgba(255, 0, 0, 0.2);
+}
+
+.profile-header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.profile-name {
+    margin: 0;
+    font-family: var(--font-title);
+}
+
+.profile-status {
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 3px 8px;
+    border-radius: 4px;
+}
+
+.status-active {
+    color: var(--color-term-green);
+    border: 1px solid var(--color-term-green);
+    background: rgba(0, 255, 65, 0.1);
+}
+
+.status-kia {
+    color: var(--color-sith-red);
+    border: 1px solid var(--color-sith-red);
+    background: rgba(255, 28, 28, 0.1);
+}
+
+.profile-detail {
+    color: #aaa;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.profile-detail strong {
+    color: #fff;
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resource Logistics | Imperial Console</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Share+Tech+Mono&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="logistics.css">
+</head>
+
+<body class="dashboard-body">
+
+  <script src="state.js"></script>
+
+  <div class="glow-overlay"></div>
+
+  <nav class="top-nav">
+    <a href="index.html" class="nav-btn">[ ⬅ RETURN TO COMMAND ]</a>
+    <h1 class="page-title">RESOURCE LOGISTICS</h1>
+    <div class="nav-btn dummy-btn">[ SUPPLY CHAIN: ONLINE ]</div>
+  </nav>
+
+  <main class="logistics-container">
+    <div class="resource-grid">
+
+      <div class="resource-card" id="card-fuel">
+        <div class="card-header">
+          <h3>Tibanna Gas (Fuel)</h3>
+          <span class="percentage" id="val-fuel">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="bar-fuel" style="width: 0%;"></div>
+        </div>
+        <p class="resource-desc">Hyperdrive and sublight engine fuel.</p>
+        <button class="action-btn" onclick="resupply('fuel', 15, this)">REQUEST RESUPPLY</button>
+      </div>
+
+      <div class="resource-card" id="card-power">
+        <div class="card-header">
+          <h3>Kyber Matrix (Power)</h3>
+          <span class="percentage" id="val-power">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="bar-power" style="width: 0%;"></div>
+        </div>
+        <p class="resource-desc">Superlaser and deflector shield energy.</p>
+        <button class="action-btn" onclick="resupply('power', 25, this)">REQUEST RESUPPLY</button>
+      </div>
+
+      <div class="resource-card" id="card-supplies">
+        <div class="card-header">
+          <h3>Fleet Munitions (Supplies)</h3>
+          <span class="percentage" id="val-supplies">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="bar-supplies" style="width: 0%;"></div>
+        </div>
+        <p class="resource-desc">Proton torpedoes and TIE Interceptor parts.</p>
+        <button class="action-btn" onclick="resupply('supplies', 20, this)">DEPLOY REINFORCEMENTS</button>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="logistics.js"></script>
+</body>
+
+</html>

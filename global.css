@@ -1,0 +1,112 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Share+Tech+Mono&display=swap');
+
+:root {
+    --color-bg: #030303;
+    --color-sith-red: #ff1c1c;
+    --color-term-green: #00ff41;
+    --font-title: 'Orbitron', sans-serif;
+    --font-data: 'Share Tech Mono', monospace;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-data);
+    color: #fff;
+    overflow-x: hidden;
+    background-color: var(--color-bg);
+}
+
+
+.dashboard-body {
+    height: 100dvh;
+    overflow: hidden;
+    background: linear-gradient(-45deg, #050202, #1a0505, #020505, #0a0000);
+    background-size: 400% 400%;
+    animation: sithPulse 15s ease infinite;
+}
+
+@keyframes sithPulse {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.main-container {
+    padding: 40px;
+    height: calc(100vh - 80px);
+    position: relative;
+    z-index: 20;
+}
+
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    position: relative;
+    z-index: 20;
+    background: linear-gradient(180deg, rgba(20, 0, 0, 0.8), transparent);
+    border-bottom: 1px solid rgba(255, 0, 0, 0.2);
+}
+
+.page-title {
+    font-family: var(--font-title);
+    margin: 0;
+    letter-spacing: 4px;
+    text-shadow: 0 0 15px var(--color-sith-red);
+}
+
+.nav-btn {
+    color: var(--color-sith-red);
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.nav-btn:hover {
+    color: #fff;
+    text-shadow: 0 0 10px var(--color-sith-red);
+}
+
+
+.action-btn {
+    background: rgba(10, 0, 0, 0.5);
+    border: 1px solid var(--color-sith-red);
+    color: var(--color-sith-red);
+    padding: 10px 20px;
+    font-family: var(--font-data);
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+.action-btn:hover {
+    background: rgba(255, 28, 28, 0.2);
+    color: #fff;
+    box-shadow: 0 0 15px var(--color-sith-red);
+}
+
+.action-btn:active {
+    transform: scale(0.95);
+}
+
+
+::-webkit-scrollbar {
+    width: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 28, 28, 0.5);
+    border-radius: 5px;
+}
