@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🌌 SARS FINAL: Imperial Command Console</h1>
+  <h1>🌌 SARS : Imperial Command Console</h1>
   <h3><i>Interdictor Fleet Operational Dashboard v1.0</i></h3>
   <p><b>"A premium, cinematic command interface engineered for state-driven fleet operations."</b></p>
   
@@ -51,4 +51,4 @@ The application is built on three core technical pillars:
 *Built by [Shresth Agrawal](https://github.com/shresthagrawal16-sketch) |
 [Ankit Kumar](https://github.com/ankit70808) |
 [Riddhi Benival](https://github.com/Riddhi25-bit) |
-[Satakshi Gupta](https://github.com/shresthagrawal16-sketch) | 2026*
+[Satakshi Gupta](https://github.com/satakshi3784) | 2026*
